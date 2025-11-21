@@ -1,0 +1,2 @@
+# -Pipeline-Machine-Learning-Ensemble-menggunakan-KNIME-Analisis-Komparatif-Berbagai-Algoritma
+ Project machine learning komprehensif yang mengimplementasikan pendekatan ensemble modeling menggunakan KNIME Analytics Platform. Project ini membandingkan empat algoritma berbeda (Gradient Boosted Trees, Random Forest, Logistic Regression, dan Decision Tree) dengan preprocessing data lengkap, EDA,, dan evaluasi model.
